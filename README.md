@@ -5,6 +5,13 @@ Proyecto de desarrollo de un chatbot en Botpress, conectado a una automatizació
 - El clima
 - Sitios turísticos
 
+## Botpress
+<img width="1273" height="276" alt="image" src="https://github.com/user-attachments/assets/d68f1bd1-64e2-4c8b-aa43-c5f616b84eeb" />
+
+## Make
+<img width="1165" height="370" alt="image" src="https://github.com/user-attachments/assets/1c0207ff-b600-4480-8aa1-638dbb6a8eff" />
+<img width="1239" height="466" alt="image" src="https://github.com/user-attachments/assets/7b82a21e-25a0-47f2-a9ea-5cd215b5d31b" />
+
 ## Configuración
 
 ### Botpress:
